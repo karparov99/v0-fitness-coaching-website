@@ -20,8 +20,7 @@ export const GlassCard = forwardRef<HTMLDivElement, GlassCardProps>(
           className
         )}
         whileHover={hover ? { 
-          scale: 1.02, 
-          boxShadow: '0 20px 40px -12px rgba(0, 0, 0, 0.3)'
+          scale: 1.02
         } : undefined}
         transition={{ duration: 0.2, ease: 'easeOut' }}
         {...props}
