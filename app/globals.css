@@ -43,8 +43,8 @@
   --radius: 0.75rem;
   
   /* Glass Effect Variables */
-  --glass-bg: oklch(0.18 0.01 250 / 0.7);
-  --glass-border: oklch(1 0 0 / 0.08);
+  --glass-bg: rgba(30, 32, 40, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
   --glass-blur: 12px;
 }
 
