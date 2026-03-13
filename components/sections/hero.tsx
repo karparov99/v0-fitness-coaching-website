@@ -43,7 +43,7 @@ export function Hero({ onCTAClick }: HeroProps) {
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-[1.1]">
               Build the body you{' '}
-              <span className="text-gradient">deserve</span>
+              <span className="text-primary">deserve</span>
             </h1>
             
             <p className="mt-6 text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-xl">

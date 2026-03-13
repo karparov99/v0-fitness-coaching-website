@@ -51,7 +51,7 @@ export function Trainer({ onCTAClick }: TrainerProps) {
             
             <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight">
               Your coach, your partner in{' '}
-              <span className="text-gradient">transformation</span>
+              <span className="text-primary">transformation</span>
             </h2>
             
             <div className="mt-6 space-y-4 text-muted-foreground leading-relaxed">
