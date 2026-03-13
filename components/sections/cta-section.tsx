@@ -11,8 +11,7 @@ export function CTASection({ onCTAClick }: CTASectionProps) {
   return (
     <section className="py-20 lg:py-28 relative overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-background" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-br from-secondary via-background to-background" />
       
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <MotionWrapper variant="fadeUp">
