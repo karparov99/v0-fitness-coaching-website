@@ -121,9 +121,6 @@
   }
   
   .text-gradient {
-    background: linear-gradient(to right, var(--primary), oklch(0.9 0.15 105));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--primary);
   }
 }
